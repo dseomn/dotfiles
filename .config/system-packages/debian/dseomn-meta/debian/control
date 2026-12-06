@@ -170,6 +170,8 @@ Recommends:
   gnome-shell-extension-caffeine,
   gnome-shell-extension-no-overview,
   gnome-shell-extension-system-monitor,
+# TODO: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1153780 - Remove this.
+  gnome-system-monitor,
   gnome-tweaks,
   gnome-weather,
   google-chrome-stable,
