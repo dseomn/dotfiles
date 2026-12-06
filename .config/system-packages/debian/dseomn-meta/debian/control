@@ -106,7 +106,6 @@ Recommends:
   uuid-runtime,
   valgrind,
   virtualenv,
-  vroom,
 Description: dseomn-dev
 
 Package: dseomn-dev-full

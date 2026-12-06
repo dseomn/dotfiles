@@ -18,24 +18,6 @@ on:
   - cron: '40 21 * * 4'
 
 jobs:
-  vim-tests:
-    runs-on: ubuntu-latest
-    steps:
-    - uses: actions/checkout@v3
-    - name: Install dependencies
-      run: |
-        wget https://github.com/google/vroom/releases/download/v0.14.0/vroom_0.14.0-1_all.deb
-        sudo apt-get update
-        sudo apt-get -y install \
-          ./vroom_0.14.0-1_all.deb \
-          bsdutils \
-          vim-gtk3
-        # Install dependencies of vim scripts.
-        sudo apt-get -y install python3-jsonschema
-    - name: Test
-      run: |
-        script --quiet --return --command \
-          'xvfb-run vroom --crawl . --skip third_party'
   python-tests:
     strategy:
       matrix:
